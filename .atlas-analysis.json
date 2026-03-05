@@ -1,0 +1,104 @@
+{
+  "projectType": "data-platform",
+  "projectName": "CoW Protocol Solver Rewards",
+  "projectDescription": "Data aggregation and accounting system for calculating solver reimbursements and rewards in CoW Protocol",
+  "theme": "sequoia",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/accounting-periods",
+              "concepts/reward-calculation",
+              "concepts/slippage-accounting",
+              "concepts/overdrafts"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/installation",
+              "guides/generating-payouts",
+              "guides/validating-transactions",
+              "guides/multi-network-support",
+              "guides/docker-usage"
+            ]
+          },
+          {
+            "group": "Data Model",
+            "pages": [
+              "data-model/overview",
+              "data-model/transfers",
+              "data-model/tokens",
+              "data-model/block-ranges"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Scripts",
+            "pages": [
+              "api/transfer-file",
+              "api/script-arguments"
+            ]
+          },
+          {
+            "group": "Models",
+            "pages": [
+              "api/accounting-period",
+              "api/transfer",
+              "api/overdraft",
+              "api/token"
+            ]
+          },
+          {
+            "group": "Fetchers",
+            "pages": [
+              "api/dune-fetcher",
+              "api/payouts",
+              "api/prices"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "api/config",
+              "api/network-settings"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Weekly accounting period calculations",
+    "Multi-chain solver reward distribution",
+    "Automated slippage and overdraft tracking",
+    "Dune Analytics integration for data aggregation",
+    "Safe multisend transaction generation",
+    "CSV transfer file export"
+  ],
+  "publicApiSurface": [
+    "src.fetch.transfer_file",
+    "src.fetch.payouts.construct_payouts",
+    "src.models.accounting_period.AccountingPeriod",
+    "src.models.transfer.Transfer",
+    "src.models.overdraft.Overdraft",
+    "src.config.AccountingConfig",
+    "src.fetch.dune.DuneFetcher",
+    "src.multisend.post_multisend"
+  ]
+}
